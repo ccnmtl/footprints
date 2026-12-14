@@ -34,7 +34,7 @@ cryptography==51.0.1  # pyOpenSSL
 
 
 chardet==7.7.0
-idna==3.21
+idna==3.22
 urllib3==2.8.0  # sentry-sdk
 
 requests==2.34.2
