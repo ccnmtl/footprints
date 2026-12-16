@@ -78,7 +78,7 @@ raven==6.10.0
 sentry-sdk[django]==3.1.0
 django-bootstrap-form==3.4
 django-debug-toolbar==9.0.0
-django-waffle==5.0.0
+django-waffle==6.0.0
 django-smoketest==1.2.2
 django-extensions==4.1
 
