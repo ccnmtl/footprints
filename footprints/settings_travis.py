@@ -18,7 +18,7 @@ if ('test' in sys.argv or 'jenkins' in sys.argv or 'validate' in sys.argv
             'HOST': '',
             'PORT': '',
             'USER': 'postgres',
-            'PASSWORD': '',
+            'PASSWORD': '',  # nosec B105
             'ATOMIC_REQUESTS': True,
         }
     }
