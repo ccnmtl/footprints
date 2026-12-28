@@ -5,7 +5,7 @@ asgiref==3.14.0
 
 feedparser==6.0.14
 
-Markdown==3.11.4
+Markdown==3.11.5
 
 smartypants==2.0.2
 olefile==0.47
