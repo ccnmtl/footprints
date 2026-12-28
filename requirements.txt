@@ -1,5 +1,5 @@
 Django>=6.1.4,<6.2
-psycopg[binary]==3.3.10
+psycopg[binary]==3.3.11
 
 asgiref==3.14.0
 
