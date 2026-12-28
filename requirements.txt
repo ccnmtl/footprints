@@ -33,7 +33,7 @@ cffi==2.1.1 # cryptography
 cryptography==51.0.1  # pyOpenSSL
 
 
-chardet==7.7.0
+chardet==7.8.0
 idna==3.22
 urllib3==2.8.1  # sentry-sdk
 
